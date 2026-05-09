@@ -1,0 +1,36 @@
+#recommand python=3.11
+# Core
+requests
+python-dotenv>=1.0.0
+
+# Web framework
+fastapi==0.115.0
+uvicorn[standard]==0.32.0
+pydantic==2.9.2
+pydantic-settings==2.6.0
+python-multipart==0.0.12
+
+# Security
+bcrypt
+
+# HTTP client
+httpx
+
+# AI and LLM
+openai
+
+# Graph Database - Neo4j
+neo4j>=5.14.0
+
+# RAG Pipeline dependencies (optional, install separately)
+lightrag-hku
+raganything
+
+# Dev tools
+pytest
+black
+# LightRAG packages
+lightrag-hku
+
+mineru
+
